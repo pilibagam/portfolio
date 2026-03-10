@@ -1,0 +1,91 @@
+---
+title: "Systems Thinking Is the Most Useful Skill No One Taught Me"
+slug: "systems-thinking-in-design"
+date: "2024-02-12"
+tags: ["Design Systems", "Process", "Product"]
+summary: "Designers are taught to think about screens. The job is actually about thinking about relationships — between components, users, teams, and constraints. Here's how systems thinking changed how I work."
+---
+
+The first time I tried to fix a design system problem, I made it worse.
+
+I was three months into my first job, and the button component was a mess. Five variants, three different hover states, inconsistent padding across sizes. I spent a week rebuilding it from scratch, published it to the library, and watched the problems multiply. Turns out the inconsistency wasn't in the button — it was in how fourteen different product flows used buttons, and my "fixed" component broke seven of them.
+
+That was my first lesson in systems thinking: **the problem you can see is almost never the problem**.
+
+---
+
+## What systems thinking actually means (for designers)
+
+Systems thinking is a discipline borrowed from engineering and ecology. At its core, it's the practice of understanding how parts of a system relate to and affect each other — not just studying the parts in isolation.
+
+For designers, this translates into a few concrete shifts:
+
+**From artifact to relationship**
+
+Instead of asking "what should this component look like?", systems thinkers ask "how does this component relate to the components around it, to the content it holds, to the screens it lives in, to the users who interact with it?"
+
+The artifact is the output. The relationship is the design.
+
+**From solution to feedback loop**
+
+Every design intervention creates ripples. Systems thinkers ask: when this change ships, what will happen? What will people do? How will that feed back into the system?
+
+**From individual to ecosystem**
+
+A screen doesn't exist in isolation. It's surrounded by other screens, by user history, by system state, by device context. Designing one screen without understanding its ecosystem is like writing one sentence without understanding the paragraph.
+
+---
+
+## Where I see designers fail (including past me)
+
+### Optimising the part, not the whole
+
+The classic trap: a designer works for two weeks to make the checkout flow perfect. Conversion improves 8%. But they never noticed the onboarding flow is losing 40% of users before they reach checkout.
+
+Systems thinkers look for leverage points — the places where a small change creates a large effect.
+
+### Solving symptoms instead of causes
+
+Button styles are inconsistent. Designer redesigns the buttons. A week later, new inconsistencies appear. Why? Because the cause was never "wrong button design" — it was the absence of a token system that governed spacing and color decisions globally.
+
+### Ignoring emergence
+
+Emergence is what happens when you put parts together and the system does something none of the parts do on their own. It's the thing that makes design hard at scale.
+
+A modal is fine. Five features each adding their own modals creates modal hell. No individual decision was wrong. The system emergent property — too many competing interruptions — was invisible until you saw it in use.
+
+---
+
+## Practical tools I use
+
+**Stock and flow diagrams** — map where information enters the system, where it's stored, and where it flows out. Useful for understanding data models and navigation architecture.
+
+**Causal loop diagrams** — draw arrows between elements to show cause-effect relationships. Add a `+` (same direction) or `-` (opposite direction) to the arrow. Very quickly reveals reinforcing and balancing loops.
+
+**The "what else is affected?" question** — before shipping any design change, I now force myself to ask this. Often the answer is nothing. But sometimes it surfaces a dependency I'd missed entirely.
+
+**Writing constraints first** — before designing a solution, I write down every constraint I know. Technical, business, user, time. The constraints are part of the system. The solution exists within them, not outside them.
+
+---
+
+## The design system lesson, restated
+
+Here's what I should have done with those buttons:
+
+Before touching a single component, I should have mapped the full system — what's inconsistent, where inconsistency lives, why it exists, and what rules (if any) govern when buttons appear.
+
+The answer would have revealed that buttons were inconsistent because *designers were making local decisions without a global standard for intent*. The fix wasn't to redesign buttons — it was to create an intent taxonomy (`primary`, `secondary`, `destructive`, `ghost`) and apply it to existing components.
+
+Same visual result. Completely different system.
+
+---
+
+## One exercise
+
+If you want to build your systems thinking muscle, try this:
+
+Pick any feature you're currently working on. Draw a circle with the feature in the middle. Add circles for every adjacent thing: the screens before it, after it, the components it uses, the user goals it serves, the business goals it serves, the technical constraints, the team constraints.
+
+Draw lines between them. Notice which lines you've never really thought about.
+
+Those lines are where your real design opportunities are.

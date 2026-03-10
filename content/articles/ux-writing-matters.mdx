@@ -1,0 +1,100 @@
+---
+title: "UX Writing Is Design. Start Treating It That Way."
+slug: "ux-writing-matters"
+date: "2023-06-18"
+tags: ["Product", "Design Systems"]
+summary: "Copy is not a decorating layer applied on top of design. It is design. The words on a button, an error message, or an empty state are as much a design decision as its colour or placement. Here's how I've changed the way I think about text."
+---
+
+There's a tell I look for when evaluating the design maturity of a team.
+
+It's not the visual quality of the work. It's not the Figma hygiene or the component library sophistication. It's this: what does the placeholder text in the wireframes say?
+
+If it says "Lorem ipsum" — or worse, "[Button label]" — the team has outsourced one of their most important design decisions to someone else. Usually to a meeting that happens too late, where someone adds words at the end rather than designing with words from the beginning.
+
+---
+
+## The myth of "we'll figure out the copy later"
+
+"Lorem ipsum" is a useful signal. It means the designer thinks copy is decoration.
+
+The problem is that copy is **structure**. Words are load-bearing.
+
+The length of a button label determines how it breaks across screen sizes. The tone of an error message determines whether a user feels blamed or supported. The choice between "Save" and "Done" and "Continue" determines the user's mental model of what they just accomplished.
+
+These aren't editorial decisions made after the design. They're design decisions made with the design.
+
+---
+
+## Four principles I've adopted
+
+### 1. Write with the design, not after it
+
+When I'm wireframing, I write real copy — or at least intentional placeholder copy that reflects the actual length and tone. Not lorem ipsum. Not "[CTA text here]."
+
+If I'm designing an empty state and I don't know what it should say, that's a product problem I should solve *now*, not later. The copy question is often a product question in disguise.
+
+### 2. Copy is your UX contract with the user
+
+Every word on screen is a promise. "Free 14-day trial" promises no charge for 14 days. "Cancel anytime" promises easy cancellation. "We'll never share your email" promises privacy.
+
+Break those promises — even through ambiguity — and you've broken trust in a way that visual design can't repair.
+
+I read every UI string as a promise and ask: can we actually keep this? Is this precisely what happens?
+
+### 3. Specificity is almost always better than vagueness
+
+Compare:
+- "Something went wrong." vs. "We couldn't save your changes. Your internet connection may be unstable."
+- "Are you sure?" vs. "Delete this project? Your files will be permanently removed."
+- "Loading..." vs. "Loading your documents..."
+
+Every specific version is better. It respects the user's intelligence. It tells them what's actually happening. It reduces anxiety.
+
+Vague copy is often the result of designers not wanting to commit to a claim or engineers not surfacing enough information. In both cases, the fix is to push on the constraint, not accept the vagueness.
+
+### 4. Tone is a design decision
+
+A confirmation dialog can be clinical: "Action completed successfully."
+
+Or it can be warm: "Done! Your changes have been saved."
+
+Or it can be witty: "Saved. Nice work."
+
+None of these is universally better. The right answer depends on context — on the product, the moment, the severity of what just happened. But the decision has to be made deliberately.
+
+Inconsistent tone is one of the easiest ways to erode trust. If your error messages feel cold and your success messages feel playful, something is off.
+
+---
+
+## The words I've banned in my design reviews
+
+**Just** — as in "just click here to get started." Minimising language that implies the task is simpler than it may be.
+
+**Please** — overused to the point of meaninglessness. Use it for genuinely polite requests, not as a verbal filler.
+
+**Easy / Simple** — unless you've tested it and it actually is. Telling users something is easy when it isn't is one of the fastest ways to make them feel incompetent.
+
+**Error has occurred** — not an error message. Tell me what error, where it occurred, and what to do about it.
+
+**N/A** — if you're tempted to write N/A, there's a design problem to solve. Either the field shouldn't exist, or there's a better way to handle the null case.
+
+---
+
+## A practical starting point
+
+If you want to take copy more seriously in your design practice, here's where to start:
+
+**Audit your current error messages**. Copy every error message in your product into a spreadsheet. Read them aloud. Ask: does each one tell the user what happened and what to do? If not, fix them.
+
+**Write the copy before the visual design for one feature**. Just try it once. Write every string — button label, helper text, empty state, error state, success message — before you open Figma. See how it changes the design that follows.
+
+**Involve a writer in critique**. If your team has a content designer or UX writer, invite them to design critiques. Not copy critiques — design critiques. The conversation will improve both the design and the copy.
+
+---
+
+Design and writing are the same thing at different resolutions.
+
+Layout creates hierarchy. Typography creates rhythm. Copy creates meaning.
+
+You can't outsource meaning.

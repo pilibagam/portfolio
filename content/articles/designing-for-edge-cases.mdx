@@ -1,0 +1,112 @@
+---
+title: "Design the Edge Case First. Then Make the Default Shine."
+slug: "designing-for-edge-cases"
+date: "2023-10-05"
+tags: ["Product", "Process"]
+summary: "Most designers prototype the happy path. The best design work happens in the uncomfortable corner cases — empty states, error states, loading states, and everything in between. Here's why I start there."
+---
+
+Every design review I've ever attended has the same dynamic.
+
+The designer presents the flow. It looks great. The meeting is almost over. Then someone — usually an engineer, occasionally a PM — says "but what happens if the user...?" and suddenly there's 45 minutes of conversation that should have happened three weeks ago.
+
+I've been that designer. I've also learned how not to be.
+
+---
+
+## The happy path is a lie
+
+Not a bad lie. A necessary fiction. When you're communicating a design direction, you show the ideal case — the user with data, the network that responds, the form that validates. That's fine. It's efficient.
+
+But the happy path is where you communicate the idea, not where you do the hard design work.
+
+The hard design work is in the edges.
+
+---
+
+## Why edges are where character lives
+
+Think about the apps you trust. Not the ones you use — the ones you *trust*. The ones that feel like they were made by people who cared.
+
+I'd bet the thing that created that feeling was how they handled something going wrong.
+
+An error message that told you exactly what happened and what to do next. An empty state that was actually helpful. A loading state that kept you oriented instead of spinning an ambiguous spinner for 8 seconds.
+
+Edge cases are the moments when the system either lets the user down or demonstrates that someone thought about them. There's no middle ground. It's either one or the other.
+
+---
+
+## The five edges I always design first
+
+### 1. The empty state
+
+This is the first state most new users will ever see, and it's the state most designers never design.
+
+Empty states do triple duty:
+- Explain what this feature is for
+- Tell users what to do next (the first action)
+- Set expectations for what the populated state will look like
+
+A search results page with no results isn't just an empty list. It's an opportunity to suggest related searches, confirm what was searched, and give the user a path forward.
+
+### 2. The error state
+
+Two error states, actually: **system errors** (network failure, server error) and **user errors** (invalid input, action not permitted).
+
+They require very different responses. System errors need empathy and a recovery path. User errors need clarity and actionability — tell me exactly what I did wrong and how to fix it.
+
+The worst error states I've seen are the ones that say "Something went wrong. Please try again." That's not an error message. It's a message that says *we thought about this as an afterthought*.
+
+### 3. The loading state
+
+Loading states are a UX discipline in themselves. The question isn't "do we show a spinner?" — it's "what's the user's mental model of what's happening?"
+
+For short loads (under 1 second): nothing or a shimmer/skeleton.
+For medium loads (1–5 seconds): a progress indicator with context ("Fetching your data...")
+For long loads (5+ seconds): a progress indicator with a time estimate and something for the user to do while they wait.
+
+And always: if a load has been running longer than expected, tell the user. Don't leave them wondering if it's still working.
+
+### 4. The partial state
+
+The in-between. A form that's been half-filled. An upload that's 60% done. An account that's created but not verified.
+
+Partial states are treacherous because they're easy to miss in design and brutal to experience as a user. Map every flow and ask: what if the user stops here? What do they see when they come back?
+
+### 5. The destructive action state
+
+Delete. Archive. Cancel. Disconnect. These are the moments when design protects users from themselves.
+
+Good destructive action design:
+- Requires deliberate confirmation (but not excessive friction)
+- Tells users exactly what will be deleted
+- Offers recovery where technically possible
+- Uses language that matches the weight of the action
+
+"Are you sure you want to delete?" is not good destructive action design. "Delete Account — This will permanently remove your data. This action cannot be undone." is closer.
+
+---
+
+## A practical workflow
+
+Here's how I've learned to work:
+
+**Start every new feature by writing the edge case list.** Before wireframes, before anything. Write down every scenario where the happy path doesn't apply. Empty, error, partial, loading, slow, permission-denied, already-exists, max-limit-reached.
+
+**Design those states first.** Not to the pixel — just enough to understand the problem. The answers you find here often change the happy path design significantly.
+
+**Then polish the default.** Once you know how the system handles every state, the happy path is actually easier to design. You're not papering over gaps — you're designing within a fully understood system.
+
+---
+
+## The test
+
+Here's how I evaluate my own work before I consider it done:
+
+I screenshot every state I've designed and lay them in a grid. Empty, loading, partial, error, success, destructive.
+
+If any cell is missing, I'm not done.
+
+If any cell looks like an afterthought — different visual language, different tone, less care — I'm not done.
+
+The grid has to feel like it all came from the same place. Because for the user, it does.

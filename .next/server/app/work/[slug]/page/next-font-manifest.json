@@ -1,0 +1,13 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/src/app/work/[slug]/page": [
+      "static/media/03bda585a99c6450-s.p.ad37b9d9.woff2",
+      "static/media/e41d5df559864f9e-s.p.380d09ea.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+      "static/media/GeistMono_Variable.p.2f937313.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

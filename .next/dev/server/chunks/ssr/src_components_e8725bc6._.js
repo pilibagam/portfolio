@@ -1,0 +1,802 @@
+module.exports = [
+"[project]/src/components/CapabilityCarousel.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "CapabilityCarousel",
+    ()=>CapabilityCarousel
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+"use client";
+;
+const CAPABILITIES = [
+    "Decision Systems",
+    "Digital Ecosystems",
+    "AI-Enabled Platforms",
+    "Human–AI Interaction",
+    "Multi-Stakeholder Products",
+    "Service Systems",
+    "Data-Driven Platforms",
+    "Product Strategy",
+    "Design Systems",
+    "Organizational Alignment",
+    "Intelligent Workflows",
+    "Scalable Platform Architecture"
+];
+/** Rendered three times so the loop is seamless at all viewport widths. */ const TRACK = [
+    ...CAPABILITIES,
+    ...CAPABILITIES,
+    ...CAPABILITIES
+];
+function CapabilityCarousel() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+        className: "py-14 sm:py-16 border-t border-border/60",
+        "aria-label": "Capabilities",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                className: "text-[0.65rem] font-mono uppercase tracking-[0.2em] text-muted/60 mb-8 px-4 sm:px-0",
+                children: "Capabilities"
+            }, void 0, false, {
+                fileName: "[project]/src/components/CapabilityCarousel.tsx",
+                lineNumber: 25,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "overflow-hidden",
+                "aria-hidden": true,
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "capability-track flex items-center whitespace-nowrap min-w-max",
+                    children: TRACK.map((label, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "capability-item inline-flex items-center gap-5 text-foreground/50 font-display font-medium text-base sm:text-[1.0625rem] tracking-[0.01em] transition-all duration-300 ease-out hover:text-foreground/90 hover:-translate-y-[2px] select-none",
+                            children: [
+                                label,
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    className: "text-foreground/20 font-sans font-light text-sm",
+                                    "aria-hidden": true,
+                                    children: "·"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/CapabilityCarousel.tsx",
+                                    lineNumber: 41,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, i, true, {
+                            fileName: "[project]/src/components/CapabilityCarousel.tsx",
+                            lineNumber: 33,
+                            columnNumber: 13
+                        }, this))
+                }, void 0, false, {
+                    fileName: "[project]/src/components/CapabilityCarousel.tsx",
+                    lineNumber: 31,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/CapabilityCarousel.tsx",
+                lineNumber: 30,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/CapabilityCarousel.tsx",
+        lineNumber: 23,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/src/components/FadingPhrase.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FadingPhrase",
+    ()=>FadingPhrase
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+"use client";
+;
+;
+const PHRASES = [
+    "that help people make better decisions",
+    "that survive real-world constraints",
+    "that respect how teams actually work",
+    "that connect strategy with everyday tools",
+    "that use AI with intention, not hype",
+    "that turn messy systems into something manageable",
+    "that are built with engineering, not against it",
+    "that balance structure and creativity",
+    "that still care about the details"
+];
+const DISPLAY_MS = 2800; // how long each phrase is fully visible
+const FADE_MS = 500; // fade-out + fade-in duration each
+function FadingPhrase() {
+    const [index, setIndex] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [visible, setVisible] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(true);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        if (("TURBOPACK compile-time value", "undefined") !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches) //TURBOPACK unreachable
+        ;
+        let swapTimer;
+        const fadeTimer = setTimeout(()=>{
+            setVisible(false);
+            swapTimer = setTimeout(()=>{
+                setIndex((i)=>(i + 1) % PHRASES.length);
+                setVisible(true);
+            }, FADE_MS);
+        }, DISPLAY_MS);
+        return ()=>{
+            clearTimeout(fadeTimer);
+            clearTimeout(swapTimer);
+        };
+    }, [
+        index
+    ]); // re-schedules automatically after each phrase change
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+        className: "block text-foreground/60",
+        style: {
+            /*
+         * Reserve 2 lines at the inherited headline font-size (line-height 1.1)
+         * so layout never shifts regardless of whether a phrase wraps or not.
+         * paddingBottom gives descenders (g, y, j) full room to render.
+         */ minHeight: "2.2em",
+            lineHeight: 1.1,
+            paddingBottom: "0.2em",
+            opacity: visible ? 1 : 0,
+            transition: `opacity ${FADE_MS}ms ease-in-out`
+        },
+        children: PHRASES[index]
+    }, void 0, false, {
+        fileName: "[project]/src/components/FadingPhrase.tsx",
+        lineNumber: 47,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/src/components/HeroAmbientShapes.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "HeroAmbientShapes",
+    ()=>HeroAmbientShapes
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+"use client";
+;
+function HeroAmbientShapes() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "absolute inset-0 overflow-hidden pointer-events-none",
+        "aria-hidden": true,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+            className: "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(400px,80vw)] h-[min(300px,60vw)] opacity-[0.12]",
+            viewBox: "0 0 200 150",
+            fill: "none",
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                    cx: "100",
+                    cy: "75",
+                    r: "2",
+                    fill: "rgba(0,0,0,0.4)"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 17,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                    cx: "50",
+                    cy: "40",
+                    r: "1.5",
+                    fill: "rgba(0,0,0,0.3)"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 18,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                    cx: "150",
+                    cy: "50",
+                    r: "1.5",
+                    fill: "rgba(0,0,0,0.3)"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 19,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                    cx: "60",
+                    cy: "110",
+                    r: "1.5",
+                    fill: "rgba(0,0,0,0.3)"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 20,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                    cx: "140",
+                    cy: "100",
+                    r: "1.5",
+                    fill: "rgba(0,0,0,0.3)"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 21,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                    cx: "30",
+                    cy: "75",
+                    r: "1",
+                    fill: "rgba(0,0,0,0.25)"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 22,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                    cx: "170",
+                    cy: "80",
+                    r: "1",
+                    fill: "rgba(0,0,0,0.25)"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 23,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "100",
+                    y1: "75",
+                    x2: "50",
+                    y2: "40",
+                    stroke: "rgba(0,0,0,0.15)",
+                    strokeWidth: "0.5"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 25,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "100",
+                    y1: "75",
+                    x2: "150",
+                    y2: "50",
+                    stroke: "rgba(0,0,0,0.15)",
+                    strokeWidth: "0.5"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 26,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "100",
+                    y1: "75",
+                    x2: "60",
+                    y2: "110",
+                    stroke: "rgba(0,0,0,0.15)",
+                    strokeWidth: "0.5"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 27,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "100",
+                    y1: "75",
+                    x2: "140",
+                    y2: "100",
+                    stroke: "rgba(0,0,0,0.15)",
+                    strokeWidth: "0.5"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 28,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "50",
+                    y1: "40",
+                    x2: "60",
+                    y2: "110",
+                    stroke: "rgba(0,0,0,0.12)",
+                    strokeWidth: "0.4"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 29,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "150",
+                    y1: "50",
+                    x2: "140",
+                    y2: "100",
+                    stroke: "rgba(0,0,0,0.12)",
+                    strokeWidth: "0.4"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 30,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "30",
+                    y1: "75",
+                    x2: "50",
+                    y2: "40",
+                    stroke: "rgba(0,0,0,0.1)",
+                    strokeWidth: "0.4"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 31,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("line", {
+                    x1: "170",
+                    y1: "80",
+                    x2: "150",
+                    y2: "50",
+                    stroke: "rgba(0,0,0,0.1)",
+                    strokeWidth: "0.4"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+                    lineNumber: 32,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+            lineNumber: 11,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/src/components/HeroAmbientShapes.tsx",
+        lineNumber: 9,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/src/components/SectionReveal.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "SectionReveal",
+    ()=>SectionReveal
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+"use client";
+;
+;
+function SectionReveal({ children, className = "" }) {
+    const ref = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const [visible, setVisible] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const el = ref.current;
+        if (!el) return;
+        const observer = new IntersectionObserver(([entry])=>{
+            if (entry.isIntersecting) setVisible(true);
+        }, {
+            threshold: 0.1,
+            rootMargin: "0px 0px -40px 0px"
+        });
+        observer.observe(el);
+        return ()=>observer.disconnect();
+    }, []);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        ref: ref,
+        className: `transition-[opacity,transform] duration-500 ease-out ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"} ${className}`,
+        children: children
+    }, void 0, false, {
+        fileName: "[project]/src/components/SectionReveal.tsx",
+        lineNumber: 34,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/src/components/PersonalDetails.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "PersonalDetails",
+    ()=>PersonalDetails
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+"use client";
+;
+/**
+ * Friendly personal visual details — minimal line icons.
+ * Opacity 0.4–0.7, placed near hero, about, footer.
+ * Feel like subtle "stickers": UX, research, systems, AI, travel, etc.
+ */ const icons = {
+    ux: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        viewBox: "0 0 24 24",
+        fill: "none",
+        stroke: "currentColor",
+        strokeWidth: "1.5",
+        className: "w-5 h-5",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 11,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M9 22V12h6v10"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 12,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/PersonalDetails.tsx",
+        lineNumber: 10,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0)),
+    research: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        viewBox: "0 0 24 24",
+        fill: "none",
+        stroke: "currentColor",
+        strokeWidth: "1.5",
+        className: "w-5 h-5",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 17,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M14 2v6h6M16 13H8M16 17H8M10 9H8"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 18,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/PersonalDetails.tsx",
+        lineNumber: 16,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0)),
+    systems: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        viewBox: "0 0 24 24",
+        fill: "none",
+        stroke: "currentColor",
+        strokeWidth: "1.5",
+        className: "w-5 h-5",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                cx: "12",
+                cy: "12",
+                r: "3"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 23,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M12 2v4M12 18v4M2 12h4M18 12h4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 24,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/PersonalDetails.tsx",
+        lineNumber: 22,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0)),
+    ai: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        viewBox: "0 0 24 24",
+        fill: "none",
+        stroke: "currentColor",
+        strokeWidth: "1.5",
+        className: "w-5 h-5",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+            d: "M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+        }, void 0, false, {
+            fileName: "[project]/src/components/PersonalDetails.tsx",
+            lineNumber: 29,
+            columnNumber: 7
+        }, ("TURBOPACK compile-time value", void 0))
+    }, void 0, false, {
+        fileName: "[project]/src/components/PersonalDetails.tsx",
+        lineNumber: 28,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0)),
+    travel: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        viewBox: "0 0 24 24",
+        fill: "none",
+        stroke: "currentColor",
+        strokeWidth: "1.5",
+        className: "w-5 h-5",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 34,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
+                cx: "12",
+                cy: "10",
+                r: "3"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 35,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/PersonalDetails.tsx",
+        lineNumber: 33,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0)),
+    sketch: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        viewBox: "0 0 24 24",
+        fill: "none",
+        stroke: "currentColor",
+        strokeWidth: "1.5",
+        className: "w-5 h-5",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M12 19l7-7 3 3-7 7-3-3z"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 40,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                d: "M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"
+            }, void 0, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 41,
+                columnNumber: 7
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/PersonalDetails.tsx",
+        lineNumber: 39,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0))
+};
+function PersonalDetails({ variant }) {
+    const config = {
+        hero: {
+            items: [
+                "ux",
+                "systems",
+                "ai"
+            ],
+            position: "top-8 right-8"
+        },
+        about: {
+            items: [
+                "research",
+                "sketch"
+            ],
+            position: "bottom-4 left-4"
+        },
+        footer: {
+            items: [
+                "travel",
+                "ai"
+            ],
+            position: "top-4 right-4"
+        }
+    };
+    const { items, position } = config[variant];
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: `absolute ${position} flex gap-3 opacity-50 pointer-events-none`,
+        "aria-hidden": true,
+        children: items.map((key)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "text-foreground/60",
+                children: icons[key]
+            }, key, false, {
+                fileName: "[project]/src/components/PersonalDetails.tsx",
+                lineNumber: 65,
+                columnNumber: 9
+            }, this))
+    }, void 0, false, {
+        fileName: "[project]/src/components/PersonalDetails.tsx",
+        lineNumber: 60,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/src/components/ScrollFlowers.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "ScrollFlowers",
+    ()=>ScrollFlowers
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+"use client";
+;
+;
+/**
+ * Decorative flowers arranged around the hero perimeter.
+ *
+ * Depth is conveyed through three zero-cost cues:
+ *   FRONT (depth 2) — large, vivid, fastest scroll parallax
+ *   MID   (depth 1) — medium, mid opacity, normal speed
+ *   BACK  (depth 0) — small, faint, slowest speed + 1px static blur
+ *
+ * The static blur on back-layer flowers never changes, so it renders
+ * once and incurs no per-frame cost beyond the already-composited layer.
+ *
+ * Non-overlap verified at a 1440 × 640 px hero viewport.
+ */ const FLOWER_PATH = "M186.4 0.113285C228.523 -2.89638 228.969 55.1389 228.969 76.5254C228.969 93.4224 221.456 96.4554 210.309 100.824C199.17 105.19 174.027 111.65 173.986 111.66C233.976 130.259 227.717 180.339 227.717 199.119C227.717 208.517 222.082 217.273 209.562 220.783C205.628 221.886 193.181 224.23 170.751 227.289C148.32 230.349 134.937 209.289 128.743 193.249C122.563 177.244 116.027 157.641 115.998 157.555C116.009 157.652 118.156 176.626 113.785 193.249C109.403 209.915 101.891 228.541 88.1191 228.541H40.3261C21.9671 228.541 7.36521 214.143 1.88767 197.978C0.825627 193.941 -3.25193 180.056 5.07419 162.92C14.2515 144.032 48.088 115.35 58.0713 108.976C48.7252 108.338 20.9411 117.656 9.86912 111.66C-2.02468 105.219 -0.145448 63.2593 0.479468 52.6357C2.35749 20.7099 59.4975 58.9674 73.9414 67.6787L35.0703 24.9727C16.7181 3.55563 33.031 0.113305 43.9912 0.113285H94.9697C124.282 -0.524129 135.116 17.9611 134.478 29.4346V58.1182C137.877 39.2083 168.558 1.38826 186.4 0.113285ZM98.1347 76.4238C87.0716 76.4239 78.1028 85.392 78.1025 96.4551C78.1025 107.518 87.0714 116.487 98.1347 116.487C109.198 116.487 118.167 107.518 118.167 96.4551C118.167 85.392 109.198 76.4238 98.1347 76.4238Z";
+const FLOWERS = [
+    // ── FRONT layer — large, close, scroll fastest ────────────────────────
+    // Top-right: dominant anchor, partially off-screen
+    {
+        size: 305,
+        pos: {
+            top: "-70px",
+            right: "-68px"
+        },
+        color: "#D97B8B",
+        opacity: 0.27,
+        flip: "",
+        speed: 0.20,
+        direction: 1,
+        initialRotation: 8
+    },
+    // Lower-left: large counterweight
+    {
+        size: 210,
+        pos: {
+            top: "calc(60% - 105px)",
+            left: "-52px"
+        },
+        color: "#C4637A",
+        opacity: 0.23,
+        flip: "scaleX(-1)",
+        speed: 0.17,
+        direction: -1,
+        initialRotation: -18
+    },
+    // ── MID layer — medium, moderate parallax ────────────────────────────
+    // Upper-left: offset above the center column
+    {
+        size: 158,
+        pos: {
+            top: "-18px",
+            left: "-32px"
+        },
+        color: "#D97B8B",
+        opacity: 0.19,
+        flip: "scaleY(-1)",
+        speed: 0.13,
+        direction: -1,
+        initialRotation: -28
+    },
+    // Center-left: fills vertical gap between UL and LL
+    {
+        size: 120,
+        pos: {
+            top: "calc(36% - 60px)",
+            left: "-20px"
+        },
+        color: "#F0B996",
+        opacity: 0.16,
+        flip: "scale(-1,-1)",
+        speed: 0.18,
+        direction: 1,
+        initialRotation: 48
+    },
+    // Center-right: small accent floating near text edge
+    {
+        size: 102,
+        pos: {
+            top: "calc(46% - 51px)",
+            right: "52px"
+        },
+        color: "#E8A87C",
+        opacity: 0.15,
+        flip: "scaleY(-1)",
+        speed: 0.22,
+        direction: 1,
+        initialRotation: 55
+    },
+    // Lower-right: balances the lower-left large flower
+    {
+        size: 138,
+        pos: {
+            top: "calc(70% - 69px)",
+            right: "-24px"
+        },
+        color: "#C4637A",
+        opacity: 0.17,
+        flip: "scale(-1,-1)",
+        speed: 0.11,
+        direction: -1,
+        initialRotation: 72
+    },
+    // ── BACK layer — small, faint, slowest, 1px blur for depth ───────────
+    // Scattered upper interior — feels like a distant flower behind the scene
+    {
+        size: 84,
+        pos: {
+            top: "calc(20% - 42px)",
+            left: "calc(22% - 42px)"
+        },
+        color: "#D97B8B",
+        opacity: 0.11,
+        flip: "scaleX(-1)",
+        speed: 0.07,
+        direction: 1,
+        initialRotation: 32,
+        blur: 1
+    },
+    // Scattered lower-right interior
+    {
+        size: 78,
+        pos: {
+            top: "calc(58% - 39px)",
+            right: "calc(22% - 39px)"
+        },
+        color: "#F0B996",
+        opacity: 0.09,
+        flip: "",
+        speed: 0.06,
+        direction: -1,
+        initialRotation: -38,
+        blur: 1
+    }
+];
+function ScrollFlowers() {
+    const refs = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(FLOWERS.map(()=>null));
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        if ("TURBOPACK compile-time truthy", 1) return;
+        //TURBOPACK unreachable
+        ;
+        let rafId;
+        const handleScroll = undefined;
+    }, []);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "hidden lg:block absolute inset-0 pointer-events-none",
+        "aria-hidden": true,
+        children: FLOWERS.map((f, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+                ref: (el)=>{
+                    refs.current[i] = el;
+                },
+                viewBox: "0 0 228 228",
+                fill: "none",
+                xmlns: "http://www.w3.org/2000/svg",
+                style: {
+                    position: "absolute",
+                    width: f.size,
+                    height: f.size,
+                    opacity: f.opacity,
+                    transform: f.flip ? `rotate(${f.initialRotation}deg) ${f.flip}` : `rotate(${f.initialRotation}deg)`,
+                    // Static blur on back-layer flowers renders once — no per-frame cost
+                    filter: f.blur ? `blur(${f.blur}px)` : undefined,
+                    willChange: "transform",
+                    ...f.pos
+                },
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                    d: FLOWER_PATH,
+                    fill: f.color
+                }, void 0, false, {
+                    fileName: "[project]/src/components/ScrollFlowers.tsx",
+                    lineNumber: 191,
+                    columnNumber: 11
+                }, this)
+            }, i, false, {
+                fileName: "[project]/src/components/ScrollFlowers.tsx",
+                lineNumber: 171,
+                columnNumber: 9
+            }, this))
+    }, void 0, false, {
+        fileName: "[project]/src/components/ScrollFlowers.tsx",
+        lineNumber: 169,
+        columnNumber: 5
+    }, this);
+}
+}),
+];
+
+//# sourceMappingURL=src_components_e8725bc6._.js.map

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/pilarbarrantes/Documents/ai%20portfolio/src/components/SkillsMarquee.tsx"],"sourcesContent":["\"use client\";\n\nimport { siteConfig } from \"../../site.config\";\n\nexport function SkillsMarquee() {\n  const content =\n    siteConfig.marqueeSkills ??\n    \"UX Strategy • AI-enabled Products • Digital Ecosystems • Design Systems\";\n\n  return (\n    <div\n      className=\"h-[60px] border-y border-border/60 bg-surface/50 overflow-hidden flex items-center\"\n      aria-hidden\n    >\n      <div className=\"marquee-container flex items-center whitespace-nowrap min-w-max\">\n        <span className=\"text-sm text-muted font-medium tracking-wide px-8\">{content}</span>\n        <span className=\"text-sm text-muted font-medium tracking-wide px-8\">{content}</span>\n      </div>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAEA;AAFA;;;AAIO,SAAS;IACd,MAAM,UACJ,+HAAU,CAAC,aAAa,IACxB;IAEF,qBACE,6LAAC;QACC,WAAU;QACV,aAAW;kBAEX,cAAA,6LAAC;YAAI,WAAU;;8BACb,6LAAC;oBAAK,WAAU;8BAAqD;;;;;;8BACrE,6LAAC;oBAAK,WAAU;8BAAqD;;;;;;;;;;;;;;;;;AAI7E;KAhBgB"}}]
+}

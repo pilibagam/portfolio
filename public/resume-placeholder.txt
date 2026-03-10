@@ -1,0 +1,4 @@
+Place your resume PDF at: /public/resume.pdf
+
+The resume page links to /resume.pdf for download.
+You can export a PDF from Figma, Adobe, or any tool and drop it here.

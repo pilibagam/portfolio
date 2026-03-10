@@ -1,0 +1,278 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CSS CUSTOM PROPERTIES — color tokens
+   ──────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Cursor glow scale — plain opacity multiplier, safe in all browsers */
+  --cursor-scale: 1;
+
+  /* Light mode — warm editorial palette */
+  --color-background: 248 245 242;        /* #F8F5F2 */
+  --color-surface: 243 239 234;           /* #F3EFEA */
+  --color-surface-2: 237 232 225;         /* #EDE8E1 */
+  --color-foreground: 20 20 20;           /* #141414 */
+  --color-muted: 74 74 74;                /* #4A4A4A */
+  --color-border: 216 210 202;            /* #D8D2CA */
+  /* Accent — deep rose */
+  --color-pink: 184 50 90;               /* #B8325A */
+  --color-pink-hover: 158 39 76;         /* #9E274C */
+  --color-orange: 214 138 100;           /* #D68A64 — warm terracotta */
+  --color-peach: 231 214 206;            /* #E7D6CE — warm neutral */
+  /* Cursor glow */
+  --cursor-glow-pink: 184 50 90;
+  --cursor-glow-orange: 214 138 100;
+}
+
+.dark {
+  /* Dark mode — purple-blue palette, WCAG AA contrast */
+  --color-background: 15 14 28;          /* #0F0E1C — dark indigo */
+  --color-surface: 26 25 46;             /* #1A192E */
+  --color-surface-2: 42 39 72;           /* #2A2748 */
+  --color-foreground: 224 231 255;       /* #E0E7FF — indigo-100, ~12:1 on bg */
+  --color-muted: 199 210 254;            /* #C7D2FE — indigo-200, ~8:1 on bg */
+  --color-border: 49 46 89;              /* #312E59 — visible, not harsh */
+  /* Accent — purple-blue (reuses --color-pink token) */
+  --color-pink: 129 140 248;             /* #818CF8 — indigo-400 */
+  --color-pink-hover: 167 139 250;      /* #A78BFA — violet-400 */
+  --color-orange: 165 180 252;           /* #A5B4FC — for gradients */
+  --color-peach: 99 102 241;             /* #6366F1 — indigo-500 */
+  /* Cursor glow */
+  --cursor-glow-pink: 129 140 248;
+  --cursor-glow-orange: 167 139 250;
+  --cursor-scale: 0.45;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BASE STYLES
+   ──────────────────────────────────────────────────────────────────────────── */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    @apply antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+    .marquee-container {
+      animation: none;
+    }
+  }
+
+  body {
+    @apply text-foreground font-sans;
+    font-size: 16px;
+    line-height: 1.6;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    /* Flat background — no gradient overlay that dulls the warm tone */
+    background-color: rgb(var(--color-background));
+    min-height: 100vh;
+  }
+
+  /* Focus visible — keyboard nav */
+  :focus-visible {
+    outline: 2px solid rgb(var(--color-pink));
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: rgb(var(--color-pink) / 0.25);
+    color: inherit;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   UTILITY CLASSES
+   ──────────────────────────────────────────────────────────────────────────── */
+
+@layer utilities {
+  /* Accent gradient text — pink & orange, uses tokens for dark mode */
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(
+      135deg,
+      rgb(var(--color-pink)) 0%,
+      rgb(var(--color-orange)) 100%
+    );
+  }
+
+  /* Softer name emphasis — desaturated, calm; used in editorial hero */
+  .name-text {
+    color: rgb(var(--color-pink) / 0.72);
+  }
+
+  /* Warm tactile card */
+  .surface-card {
+    @apply rounded-2xl;
+    background-color: rgb(var(--color-surface));
+    border: 1px solid rgb(var(--color-border));
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.05), 0 8px 30px rgb(0 0 0 / 0.06);
+    transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+  }
+
+  .surface-card:hover {
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.05),
+      0 8px 30px rgb(0 0 0 / 0.06),
+      0 0 20px rgb(var(--color-pink) / 0.15);
+    transform: translateY(-6px);
+  }
+
+  /* Skip to content (a11y) */
+  .skip-to-content {
+    @apply absolute left-4 top-4 z-[9999] px-4 py-2 bg-accent text-white rounded-lg font-medium text-sm;
+    transform: translateY(-200%);
+    transition: transform 200ms;
+  }
+  .skip-to-content:focus {
+    transform: translateY(0);
+  }
+
+  /* Prose overrides for MDX */
+  .mdx-prose {
+    @apply prose prose-lg max-w-none dark:prose-invert;
+  }
+
+  .mdx-prose h1,
+  .mdx-prose h2,
+  .mdx-prose h3,
+  .mdx-prose h4 {
+    @apply font-display;
+    letter-spacing: -0.02em;
+    scroll-margin-top: 6rem;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   FLOWERS — dark mode
+   In light mode flowers are light pastels that sit naturally on the warm bg.
+   In dark mode the same colors at low opacity blend to dark blobs, so we switch
+   to mix-blend-mode:screen which makes them additive (glowing) instead.
+   ──────────────────────────────────────────────────────────────────────────── */
+
+.dark .scroll-flowers svg {
+  mix-blend-mode: screen;
+  opacity: 0.55; /* screen blending needs higher source opacity to be visible */
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SCROLLBAR
+   ──────────────────────────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-pink) / 0.5);
+}
+
+/* Hide scrollbars inside lightbox while preserving scroll/pan behavior */
+.lightbox-scroll {
+  scrollbar-width: none; /* Firefox */
+}
+.lightbox-scroll::-webkit-scrollbar {
+  display: none; /* WebKit */
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SCROLL ARROW
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes scrollBob {
+  0%, 100% { transform: translateY(0);    opacity: 1;    }
+  50%       { transform: translateY(5px); opacity: 0.55; }
+}
+
+.scroll-arrow {
+  animation: scrollBob 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-arrow { animation: none; }
+}
+
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   HERO ENTRANCE
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes heroFadeUp {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.hero-fade-up {
+  animation: heroFadeUp 0.65s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-fade-up {
+    animation: none;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   MARQUEE (legacy — SkillsMarquee)
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-container {
+  animation: marquee 40s linear infinite;
+  will-change: transform;
+}
+
+.marquee-container:hover {
+  animation-play-state: paused;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CAPABILITY CAROUSEL
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes capabilityScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-33.333%); }
+}
+
+.capability-track {
+  animation: capabilityScroll 55s linear infinite;
+  will-change: transform;
+}
+
+/* Pause + keep items interactive on hover */
+.capability-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capability-track {
+    animation: none;
+  }
+}
+
+.marquee-content {
+  display: inline-block;
+}
